@@ -20,6 +20,6 @@
     }
   ],
   "dependencies": {
-    "com.phoria.mandala.sdk": "https://github.com/phoriaverse/mandala-sdk.git#v1.0.0"
+    "com.phoria.mandala.sdk": "https://github.com/phoriaverse/mandala-sdk.git#1.0.0"
   }
 }
