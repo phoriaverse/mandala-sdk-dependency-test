@@ -1,0 +1,25 @@
+{
+  "name": "com.phoria.mandala.sdk.test",
+  "displayName": "Mandala SDK Dependency Test",
+  "description": "This is a test to confirm that Git-based package dependencies work as expected.",
+  "author": {
+    "name": "PHORIA Studios",
+    "email": "developers@phoria.com.au",
+    "url": "https://www.phoria.com.au/"
+  },
+  "repository": "github:phoriaverse/mandala-sdk-dependency-test.git",
+  "unity": "6000.2",
+  "unityRelease": "12f1",
+  "version": "1.0.0",
+  "type": "template",
+  "samples": [
+    {
+      "displayName": "Sample A",
+      "description": "Sample to demonstrate system A",
+      "path": "Samples~/Sample A"
+    }
+  ],
+  "dependencies": {
+    "com.phoria.mandala.sdk": "https://github.com/phoriaverse/mandala-sdk.git#v1.0.0"
+  }
+}
